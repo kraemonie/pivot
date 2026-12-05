@@ -45,6 +45,7 @@ Pivot goes beyond simply displaying answers. It supports learning through step-b
     <img src="docs/demo/pivot-preview-v0.1.5.gif" width="300" height="533" alt="Pivot app demo preview">
   </a>
   <p><em>Tap the preview to watch the full app demonstration.</em></p>
+  <p><strong><a href="docs/demo/walkthrough/pivot-walkthrough.mp4">Watch the 60-second walkthrough</a></strong> (1920 × 1080): solving a matrix, every row operation, scanning a handwritten photo, and a practice quiz.</p>
   <p><a href="docs/demo/README.md">Video details and music credits</a></p>
 </div>
 
@@ -334,6 +335,6 @@ Montserrat and Space Grotesk are bundled under the SIL Open Font License; licens
 
 **PIVOT — Make Every Row Operation Count.**
 
-[Download APK](https://github.com/kraemonie/pivot/releases/latest) · [View Source Code](https://github.com/kraemonie/pivot) · [Watch Demo](https://github.com/kraemonie/pivot/blob/main/docs/demo/pivot-showcase-v0.1.5.mp4)
+[Download APK](https://github.com/kraemonie/pivot/releases/latest) · [View Source Code](https://github.com/kraemonie/pivot) · [Watch Demo](https://github.com/kraemonie/pivot/blob/main/docs/demo/pivot-showcase-v0.1.5.mp4) · [Watch Walkthrough](https://github.com/kraemonie/pivot/blob/main/docs/demo/walkthrough/pivot-walkthrough.mp4)
 
 </div>
